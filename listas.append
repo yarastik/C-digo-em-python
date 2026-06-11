@@ -1,0 +1,30 @@
+infantil = []
+juvenil = []
+junior = []
+adulto = []
+
+cadastros = 0
+
+while cadastros < 10:
+ aluno = input("Nome do aluno: ")
+ idade = int(input("Idade do aluno: "))
+
+if idade < 0:
+ print("Idade inválida")
+elif idade < 12:
+ infantil.append(aluno)
+ cadastros += 1
+elif idade >= 12 and idade <= 14:
+ juvenil.append(aluno)
+ cadastros += 1
+elif idade >= 15 and idade <= 17:
+ junior.append(aluno)
+ cadastros += 1
+elif idade >= 18:
+ adulto.append(aluno)
+ cadastros += 1
+
+print(f"\nNacategoria infantil há: {len(infantil)} alunos\n")
+print(f"Na categoria juvenil há: {len(juvenil)} alunos\n")
+print(f"Na categoria junior há: {len(junior)} alunos \n")
+print(f"Na categoria adulta há: {len(adulto)} alunos \n")
